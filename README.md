@@ -4,6 +4,7 @@
 [![CodeQL](https://github.com/BpsLogicBuilder/LogicBuilder.App.Bsl.Business/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/BpsLogicBuilder/LogicBuilder.App.Bsl.Business/actions/workflows/github-code-scanning/codeql)
 [![codecov](https://codecov.io/github/BpsLogicBuilder/LogicBuilder.App.Bsl.Business/graph/badge.svg?token=AR2BPMR4TA)](https://codecov.io/github/BpsLogicBuilder/LogicBuilder.App.Bsl.Business)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=BpsLogicBuilder_LogicBuilder.App.Bsl.Business&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=BpsLogicBuilder_LogicBuilder.App.Bsl.Business)
+[![NuGet](https://img.shields.io/nuget/v/LogicBuilder.App.Bsl.Business.svg)](https://www.nuget.org/packages/LogicBuilder.App.Bsl.Business)
 
 ## Overview
 
