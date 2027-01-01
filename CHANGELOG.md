@@ -1,3 +1,4 @@
+* 2027-01-01 - AB#302: Add single value request and response classes.
 * 2026-07-29 - AB#205: Making NuGet one of the release feeds.
 * 2026-06-22 - AB#154: Fixing package references.
 * 2026-06-19 - AB#151: Minor correction on ReadMe.
