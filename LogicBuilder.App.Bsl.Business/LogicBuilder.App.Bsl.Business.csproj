@@ -13,7 +13,7 @@
 		<EmbedUntrackedSources>true</EmbedUntrackedSources>
 		<Description>This library holds the request and response structures which a LogicBuilder business service depends on.</Description>
 		<PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
-		<PackageReleaseNotes>Making NuGet one of the release feeds.</PackageReleaseNotes>
+		<PackageReleaseNotes>Adding single value request and response classes.</PackageReleaseNotes>
 		<PackageTags>linq expressions</PackageTags>
 		<Copyright>Copyright © BPS 2026</Copyright>
 		<RepositoryUrl>https://github.com/BpsLogicBuilder/LogicBuilder.App.Bsl.Business</RepositoryUrl>
@@ -35,13 +35,13 @@
 
 	<ItemGroup>
 		<PackageReference Include="LogicBuilder.Attributes" Version="2.0.6" />
-		<PackageReference Include="LogicBuilder.Domain" Version="8.0.1" />
-		<PackageReference Include="LogicBuilder.Structures" Version="8.0.3" />
-		<PackageReference Include="MinVer" Version="7.0.0">
+		<PackageReference Include="LogicBuilder.Domain" Version="8.2.0" />
+		<PackageReference Include="LogicBuilder.Structures" Version="9.0.0" />
+		<PackageReference Include="MinVer" Version="8.0.0">
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
-		<PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.301" PrivateAssets="All" />
+		<PackageReference Include="Microsoft.SourceLink.GitHub" Version="11.0.101" PrivateAssets="All" />
 	</ItemGroup>
 
 </Project>

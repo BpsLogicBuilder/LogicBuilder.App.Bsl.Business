@@ -11,7 +11,7 @@ namespace LogicBuilder.App.Bsl.Business.Tests.Requests
         {
             // Arrange
             var options = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
-            options.Converters.Add(new LogicBuilder.Domain.Json.ModelConverter());
+            options.Converters.Add(new LogicBuilder.Domain.Json.ModelConverter(typeof(TestModel).Assembly));
 
             var request = new DeleteEntityRequest
             {
